@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEA Team — Assessment Itinerary · Loraine's Ridge Golf Course</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --g1:#547326;--g2:#8CBF3F;--g3:#BBD979;--g4:#EEF5D9;
+  --ch:#404041;--ink:#2a2a2a;--muted:#717171;--subtle:#b0b0b0;
+  --bg:#F6F8F1;--card:#ffffff;--border:#e0e8cc;
+  --radius:10px;--ff:'DM Sans',sans-serif;--fm:'DM Mono',monospace;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff);background:var(--bg);color:var(--ink);font-size:14px;line-height:1.5}
+
+/* ══ HEADER ══════════════════════════════════════════════════════ */
+.masthead{background:var(--g1);color:#fff;padding:28px 36px 20px}
+.masthead-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.org{font-size:11px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;opacity:.7;margin-bottom:6px}
+.project-title{font-size:24px;font-weight:600;letter-spacing:-.3px;line-height:1.2}
+.project-sub{font-size:13px;opacity:.75;margin-top:4px}
+.pid{font-family:var(--fm);background:rgba(255,255,255,.15);padding:4px 10px;border-radius:5px;font-size:11px;letter-spacing:.5px;white-space:nowrap}
+.ribbon{background:var(--g2);display:flex;gap:20px;padding:10px 36px;flex-wrap:wrap;align-items:center}
+.ribbon-item{font-size:12px;color:#fff;display:flex;align-items:center;gap:6px}
+.ribbon-item b{font-weight:600}
+.tag{background:rgba(255,255,255,.22);border-radius:4px;padding:2px 8px;font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+
+/* ══ PROGRESS BAR ════════════════════════════════════════════════ */
+.prog-bar-wrap{background:var(--g1);padding:0 36px 16px}
+.prog-header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.prog-title{font-size:11px;font-weight:600;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:.8px}
+.prog-count{font-family:var(--fm);font-size:13px;color:#fff;font-weight:500}
+.prog-track{background:rgba(255,255,255,.2);border-radius:999px;height:8px;overflow:hidden}
+.prog-fill{background:var(--g3);height:100%;border-radius:999px;transition:width .4s cubic-bezier(.4,0,.2,1);width:0%}
+.prog-pct{font-size:11px;color:rgba(255,255,255,.6);margin-top:4px;text-align:right}
+
+/* ══ LAYOUT ══════════════════════════════════════════════════════ */
+.wrap{max-width:980px;margin:0 auto;padding:28px 24px 60px}
+
+
+/* ══ FACTS ═══════════════════════════════════════════════════════ */
+.facts{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.fact{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:10px 16px;min-width:110px;flex:1}
+.fact-n{font-size:20px;font-weight:600;color:var(--g1);line-height:1}
+.fact-l{font-size:11px;color:var(--muted);margin-top:3px}
+.fact.hi{background:var(--g4);border-color:var(--g3)}
+
+/* ══ ROSTER ══════════════════════════════════════════════════════ */
+.roster{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px 20px;margin-bottom:20px}
+.roster-head{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--g1);margin-bottom:12px}
+.roster-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.sub{background:var(--bg);border-radius:7px;padding:10px 12px}
+.sub h4{font-size:11px;font-weight:700;margin-bottom:5px}
+.sub ul{list-style:none;font-size:11px;color:var(--muted);line-height:1.9}
+.sub ul li::before{content:'→';margin-right:5px;font-size:9px;color:var(--g2);font-weight:700}
+.note-arrival{background:#FFF8E6;border-left:3px solid #E6A817;border-radius:0 6px 6px 0;padding:6px 10px;font-size:11px;color:#7a5500;margin-top:6px;line-height:1.5}
+.t-marine h4{color:#085041}.t-a h4{color:#3B6D11}.t-b h4{color:#4a5e10}.t-water h4{color:#404041}
+
+/* ══ NOTICE ══════════════════════════════════════════════════════ */
+.notice{background:#FFF8E6;border:1px solid #F5C97A;border-radius:8px;padding:10px 14px;margin-bottom:16px;font-size:11px;color:#6b4800;line-height:1.7}
+.notice strong{color:#5a3a00;display:block;margin-bottom:2px;font-size:11px}
+
+/* ══ QUICK LINKS ═════════════════════════════════════════════════ */
+.ql-section{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:14px 18px;margin-bottom:20px}
+.ql-head{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--g1);margin-bottom:10px;display:flex;align-items:center;gap:7px}
+.ql-head::after{content:'';flex:1;height:1px;background:var(--g3)}
+.ql-grid{display:flex;flex-direction:column;gap:6px}
+.ql-link{display:flex;align-items:center;gap:10px;padding:8px 12px;background:var(--bg);border:1px solid var(--border);border-radius:7px;text-decoration:none;color:var(--ink);transition:border-color .15s,background .15s}
+.ql-link:hover{border-color:var(--g2);background:var(--g4)}
+.ql-link.upload{border-color:#BBD979;background:var(--g4)}
+.ql-link.upload:hover{border-color:var(--g1);background:#daedb0}
+.ql-icon{width:32px;height:32px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0}
+.ql-icon-pre{background:#DDEAF7}.ql-icon-ass{background:#D4F0E5}.ql-icon-coo{background:#EEF5D9}.ql-icon-upl{background:#BBD979}
+.ql-text{flex:1;min-width:0}
+.ql-name{font-size:12px;font-weight:600;color:var(--ink);display:block;line-height:1.3}
+.ql-desc{font-size:10px;color:var(--muted);display:block;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ql-arrow{font-size:13px;color:var(--g2);flex-shrink:0;font-weight:600}
+.ql-sep{border:none;border-top:1px dashed var(--border);margin:6px 0}
+
+/* ══ LEGEND ══════════════════════════════════════════════════════ */
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.leg{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--muted);background:var(--card);border:1px solid var(--border);border-radius:5px;padding:3px 8px}
+.ldot{width:9px;height:9px;border-radius:2px;flex-shrink:0}
+
+/* ══ PHASE LABEL ═════════════════════════════════════════════════ */
+.phase-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.2px;color:var(--g1);padding:18px 0 8px 148px;display:flex;align-items:center;gap:10px}
+.phase-label.first{padding-top:0}
+.phase-label::after{content:'';flex:1;height:1px;background:var(--g3);opacity:.6}
+
+/* ══ TIMELINE ROW ════════════════════════════════════════════════ */
+.tl-row{display:flex;align-items:flex-start;margin-bottom:5px}
+.tl-day{width:144px;flex-shrink:0;padding:7px 12px 7px 0;text-align:right}
+.day-bubble{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;font-size:10px;font-weight:700;margin-right:6px;vertical-align:middle;flex-shrink:0}
+.day-n{font-size:12px;font-weight:600;color:var(--ink)}
+.day-d{font-size:11px;color:var(--muted);display:block;padding-left:32px;margin-top:1px}
+.day-prog{display:block;padding-left:32px;margin-top:3px}
+.day-prog-bar{height:3px;background:#e0e8cc;border-radius:999px;overflow:hidden;margin-bottom:2px}
+.day-prog-fill{height:100%;background:var(--g2);border-radius:999px;transition:width .3s ease}
+.day-prog-txt{font-size:9px;color:var(--subtle);font-family:var(--fm)}
+.tl-acts{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+
+/* ══ ACTIVITY CARD ═══════════════════════════════════════════════ */
+.act-wrap{position:relative}
+.act{width:100%;text-align:left;border:none;border-radius:8px;padding:8px 11px 8px 38px;cursor:pointer;transition:transform .12s,filter .12s,opacity .3s;position:relative;overflow:hidden}
+.act::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;opacity:.5}
+.act:hover{transform:translateX(3px);filter:brightness(.94)}
+.act-hd{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.act-title{font-size:12px;font-weight:600;line-height:1.35;flex:1;transition:all .25s}
+.p-badge{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;padding:1px 6px;border-radius:3px;background:var(--g2);color:#fff;flex-shrink:0;align-self:center}
+.act-sub{font-size:11px;opacity:.75;margin-top:2px;line-height:1.3;transition:all .25s}
+.act-who{font-size:10px;font-weight:600;opacity:.6;margin-top:3px}
+.act-night{font-size:10px;font-style:italic;margin-top:3px;opacity:.7}
+.no-click:hover{transform:none;filter:none;cursor:default}
+
+/* ── checkbox ── */
+.act-check{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:18px;height:18px;border-radius:5px;border:2px solid rgba(0,0,0,.2);background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s;z-index:2;flex-shrink:0}
+.act-check:hover{border-color:var(--g2);background:var(--g4)}
+.act-check svg{display:none;width:10px;height:10px}
+.locked-overlay{pointer-events:none}
+
+/* ── done state ── */
+.act.done .act-title{text-decoration:line-through;opacity:.5}
+.act.done .act-sub{opacity:.4}
+.act.done .act-who{opacity:.3}
+.act.done .act-night{opacity:.3}
+.act.done{opacity:.75}
+.act.done .act-check{background:var(--g2);border-color:var(--g1)}
+.act.done .act-check svg{display:block}
+.done-stamp{display:none;font-size:9px;font-weight:700;color:var(--g1);text-transform:uppercase;letter-spacing:.5px;margin-top:3px;font-family:var(--fm)}
+.act.done .done-stamp{display:block}
+
+/* ── colour tokens ── */
+.ca{background:#DDEAF7;color:#0C447C}.ca::before{background:#185FA5}
+.cb{background:#EEF5D9;color:#27500A}.cb::before{background:#547326}
+.cc{background:#D2EFE4;color:#075040}.cc::before{background:#0F6E56}
+.cd{background:#E3F0D0;color:#2e5200}.cd::before{background:#639922}
+.ce{background:#D8EABF;color:#2a4e00}.ce::before{background:#8CBF3F}
+.cf{background:#FEF0D5;color:#5c3400}.cf::before{background:#BA7517}
+.cg{background:#EAEAE4;color:#2a2a2a}.cg::before{background:#888780}
+.ch{background:#F3D8E6;color:#4a1226}.ch::before{background:#993556}
+.ci{background:#E7E4FB;color:#251a5c}.ci::before{background:#534AB7}
+.rest-card{background:var(--g4);color:var(--g1);border:1.5px dashed var(--g2)}.rest-card::before{display:none}
+.arrival-card{background:#FFFBF0;color:#5c3400;border:1px solid #F5C97A}.arrival-card::before{background:#EF9F27}
+
+/* ══ PANEL ═══════════════════════════════════════════════════════ */
+.panel{display:none;background:var(--card);border-radius:9px;margin:3px 0 8px;border:1px solid var(--border);box-shadow:0 3px 12px rgba(84,115,38,.08);overflow:hidden}
+.panel.open{display:block}
+.panel-inner{padding:14px 16px}
+.panel h4{font-size:13px;font-weight:600;margin-bottom:3px}
+.panel .who{font-size:11px;color:var(--muted);margin-bottom:12px}
+.panel .who span{color:var(--g1);font-weight:600}
+.panel-sec{margin-bottom:10px}
+.panel-sec:last-child{margin-bottom:0}
+.panel-sec h5{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--g1);margin-bottom:5px;padding-bottom:3px;border-bottom:1px solid var(--g4)}
+.panel-sec ul{padding-left:0;list-style:none}
+.panel-sec ul li{font-size:11px;color:var(--muted);line-height:1.8;padding-left:14px;position:relative}
+.panel-sec ul li::before{content:'·';position:absolute;left:4px;color:var(--g2);font-weight:900;font-size:14px;line-height:1.3}
+.panel-night{background:#F0ECF8;border-radius:6px;padding:8px 10px;margin-top:8px;font-size:11px;color:#351a5a;line-height:1.7}
+.panel-night strong{color:#534AB7;display:block;margin-bottom:2px;font-size:10px;text-transform:uppercase;letter-spacing:.5px}
+.panel-alert{background:#FFF8E6;border-left:3px solid #E6A817;padding:7px 10px;border-radius:0 5px 5px 0;font-size:11px;color:#6b4800;margin-bottom:10px;line-height:1.5}
+.panel-close-row{display:flex;justify-content:flex-end;padding:8px 14px;background:var(--bg);border-top:1px solid var(--border)}
+.close-btn{background:none;border:none;font-size:11px;color:var(--subtle);cursor:pointer;padding:2px 6px;border-radius:4px;font-family:var(--ff)}
+.close-btn:hover{color:var(--g1);background:var(--g4)}
+
+/* ══ DIVIDER ═════════════════════════════════════════════════════ */
+.phase-div{border:none;border-top:1px dashed var(--g3);margin:10px 0 0}
+
+/* ══ DAY BUBBLES ═════════════════════════════════════════════════ */
+.b-travel{background:var(--g1);color:#fff}
+.b-field{background:var(--g2);color:#fff}
+.b-rest{background:var(--g3);color:var(--g1)}
+.b-agency{background:var(--g3);color:var(--g1)}
+.b-wrap{background:#e8e8e0;color:var(--ch)}
+
+
+/* ══ REMARKS ═════════════════════════════════════════════════════ */
+.remarks-section{margin-top:10px;border-top:1px solid var(--g4);padding-top:10px}
+.remarks-label{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--g1);margin-bottom:5px}
+.remarks-textarea{width:100%;min-height:64px;border:1.5px solid var(--border);border-radius:7px;padding:8px 10px;font-size:12px;font-family:var(--ff);color:var(--ink);background:var(--bg);resize:vertical;outline:none;transition:border-color .15s;line-height:1.5}
+.remarks-textarea:focus{border-color:var(--g2);background:#fff}
+.remarks-textarea::placeholder{color:var(--subtle)}
+.remarks-saved{font-size:10px;color:var(--g2);font-weight:600;margin-top:3px;height:14px;opacity:0;transition:opacity .3s}
+.remarks-saved.show{opacity:1}
+.act-remark-preview{font-size:10px;font-style:italic;margin-top:3px;color:var(--g1);opacity:.8;display:none;padding-left:2px;line-height:1.4}
+.act-remark-preview.vis{display:block}
+
+/* ══ FOOTER ══════════════════════════════════════════════════════ */
+.footer{background:var(--g1);color:rgba(255,255,255,.65);text-align:center;padding:14px;font-size:11px;margin-top:40px;letter-spacing:.3px}
+
+/* ══ PRINT ═══════════════════════════════════════════════════════ */
+@media print{
+  .prog-bar-wrap,.track-bar{display:none!important}
+  .panel{display:block!important;box-shadow:none}
+  .panel-close-row{display:none}
+  .masthead,.ribbon{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .act-check{display:none}
+  .act{padding-left:11px}
+}
+@media(max-width:600px){
+  .phase-label{padding-left:102px}
+  .tl-day{width:100px}
+  .masthead{padding:20px 18px 14px}
+  .ribbon{padding:10px 18px}
+  .prog-bar-wrap{padding:0 18px 14px}
+  .wrap{padding:18px 14px 48px}
+}
+
+/* ══ TAB SWITCHER ════════════════════════════════════════════════ */
+.tab-bar{display:flex;gap:4px;padding:14px 36px 0;background:var(--g1)}
+.tab-btn{background:rgba(255,255,255,.15);color:rgba(255,255,255,.8);border:none;border-radius:8px 8px 0 0;padding:9px 22px;font-size:13px;font-weight:600;font-family:var(--ff);cursor:pointer;transition:all .15s}
+.tab-btn.active{background:var(--bg);color:var(--g1)}
+.tab-btn:hover:not(.active){background:rgba(255,255,255,.25);color:#fff}
+.tab-pane{display:none}.tab-pane.active{display:block}
+
+/* ══ BUDGET TRACKER ══════════════════════════════════════════════ */
+.budget-wrap{max-width:980px;margin:0 auto;padding:28px 24px 60px}
+
+/* summary cards */
+.bsummary{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.bcard{flex:1;min-width:140px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 18px}
+.bcard.hi{background:var(--g4);border-color:var(--g3)}
+.bcard.warn{background:#FFF8E6;border-color:#F5C97A}
+.bcard.danger{background:#FEF0F0;border-color:#F5AAAA}
+.bcard-lbl{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin-bottom:6px}
+.bcard-val{font-size:22px;font-weight:600;color:var(--g1);font-family:var(--fm);line-height:1}
+.bcard.warn .bcard-val{color:#8a5200}
+.bcard.danger .bcard-val{color:#c0392b}
+.bcard-sub{font-size:11px;color:var(--muted);margin-top:4px}
+
+/* utilization bar */
+.util-wrap{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 18px;margin-bottom:22px}
+.util-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.util-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.7px;color:var(--g1)}
+.util-pct{font-family:var(--fm);font-size:13px;font-weight:600;color:var(--ink)}
+.util-track{height:10px;background:#e0e8cc;border-radius:999px;overflow:hidden}
+.util-fill{height:100%;border-radius:999px;transition:width .5s cubic-bezier(.4,0,.2,1);background:var(--g2)}
+.util-fill.over{background:#e74c3c}
+
+/* section heading */
+.bsec-head{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--g1);margin:22px 0 8px;display:flex;align-items:center;gap:8px}
+.bsec-head::after{content:'';flex:1;height:1px;background:var(--g3)}
+
+/* budget table */
+.btable{width:100%;border-collapse:collapse;background:var(--card);border-radius:10px;overflow:hidden;border:1px solid var(--border);margin-bottom:8px}
+.btable th{background:var(--g1);color:#fff;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;padding:10px 12px;text-align:left}
+.btable th.num{text-align:right}
+.btable td{padding:9px 12px;font-size:12px;border-bottom:1px solid var(--border);color:var(--ink);vertical-align:top}
+.btable tr:last-child td{border-bottom:none}
+.btable tr:nth-child(even) td{background:#fafcf7}
+.btable td.num{text-align:right;font-family:var(--fm);font-size:12px}
+.btable td.remarks{font-size:11px;color:var(--muted);font-style:italic}
+.btable tfoot td{background:var(--g4);font-weight:700;color:var(--g1);border-top:2px solid var(--g2)}
+.btable tfoot td.num{font-family:var(--fm)}
+
+/* actual input */
+.actual-input{width:110px;border:1.5px solid var(--border);border-radius:6px;padding:5px 8px;font-size:12px;font-family:var(--fm);text-align:right;outline:none;background:var(--bg);color:var(--ink);transition:border-color .15s}
+.actual-input:focus{border-color:var(--g2);background:#fff}
+.actual-input.over{border-color:#e74c3c;background:#FEF0F0}
+
+/* status badge */
+.bstatus{display:inline-block;font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;padding:2px 6px;border-radius:3px}
+.bs-pending{background:#F1EFE8;color:#888}
+.bs-partial{background:#FEF0D5;color:#8a5200}
+.bs-done{background:#D4F0E5;color:#085041}
+.bs-over{background:#FEF0F0;color:#c0392b}
+
+/* per diem table */
+.pdiem-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin-bottom:8px}
+.pdiem-card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:10px 14px;display:flex;align-items:center;gap:10px}
+.pdiem-name{font-size:12px;font-weight:600;flex:1}
+.pdiem-days{font-size:11px;color:var(--muted)}
+.pdiem-amt{font-family:var(--fm);font-size:12px;font-weight:600;color:var(--g1)}
+
+/* note box */
+.bnote{background:#FFF8E6;border:1px solid #F5C97A;border-radius:8px;padding:9px 14px;font-size:11px;color:#6b4800;line-height:1.7;margin-bottom:16px}
+.bnote strong{display:block;margin-bottom:2px;color:#5a3a00}
+
+/* reset budget btn */
+.breset{background:none;border:1px solid #ddd;border-radius:6px;padding:5px 12px;font-size:11px;color:var(--muted);cursor:pointer;font-family:var(--ff);transition:all .15s}
+.breset:hover{border-color:#e05050;color:#c0392b}
+
+</style>
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<div class="masthead">
+  <div class="masthead-top">
+    <div>
+      <p class="org">Envi-comm Corporation · Environmental Services Dept · SEA Team</p>
+      <h1 class="project-title">Loraine's Ridge Golf Course Project</h1>
+      <p class="project-sub">Environmental Impact Assessment — Baseline Field Assessment Itinerary</p>
+    </div>
+    <div class="pid">PID-2026-0429</div>
+  </div>
+</div>
+<div class="ribbon">
+  <div class="ribbon-item"><b>Mar 18 – 31, 2026</b> · 14 Days</div>
+  <div class="ribbon-item"><span class="tag">📋 Updated</span> Per Excel itinerary</div>
+  <div class="ribbon-item"><b>Rest:</b> Mar 22 &amp; Mar 29</div>
+  <div class="ribbon-item"><b>Last day:</b> Mar 31 (Tue)</div>
+  <div class="ribbon-item"><b>10</b> SEA team members</div>
+</div>
+
+<!-- ══ PROGRESS BAR ══ -->
+
+<!-- ══ TAB BAR ══ -->
+<div class="tab-bar">
+  <button class="tab-btn active" onclick="switchTab('itinerary',this)">📅 Itinerary</button>
+  <button class="tab-btn" onclick="switchTab('budget',this)">💰 Budget Tracker</button>
+</div>
+
+<div id="tab-itinerary" class="tab-pane active">
+<div class="prog-bar-wrap">
+  <div class="prog-header">
+    <span class="prog-title">Overall progress</span>
+    <span class="prog-count" id="prog-count">0 / 0 activities</span>
+  </div>
+  <div class="prog-track"><div class="prog-fill" id="prog-fill"></div></div>
+  <div class="prog-pct" id="prog-pct">0% complete</div>
+</div>
+
+<div class="wrap">
+
+  <div class="track-bar">
+    <div class="track-info"><span>✅</span><span>Click any checkbox to mark an activity complete. Progress saves automatically.</span></div>
+    <button class="reset-btn" onclick="confirmReset()">↺ Reset all</button>
+  </div>
+
+  <!-- facts -->
+  <div class="facts">
+    <div class="fact hi"><div class="fact-n">14</div><div class="fact-l">Total days</div></div>
+    <div class="fact hi"><div class="fact-n">9</div><div class="fact-l">Field assessment days</div></div>
+    <div class="fact"><div class="fact-n">6</div><div class="fact-l">Bat collections</div></div>
+    <div class="fact"><div class="fact-n">Mar 22 &amp; 29</div><div class="fact-l">Rest days</div></div>
+    <div class="fact"><div class="fact-n">Mar 26</div><div class="fact-l">Engineering arrives</div></div>
+    <div class="fact"><div class="fact-n">Mar 31</div><div class="fact-l">Return departure</div></div>
+  </div>
+
+  <!-- notice -->
+  <div class="notice">
+    <strong>📋 Schedule Notes — Updated per Excel Itinerary &amp; Maps</strong>
+    Engineering Team (Justine &amp; Mike) departs Cebu on Mar 25 (5:00 PM), arrives site Mar 26 AM. &nbsp;·&nbsp;
+    Terrestrial &amp; Marine teams operate Mar 20–31 with rest on Mar 22 &amp; Mar 29. &nbsp;·&nbsp;
+    Bat surveys: 6 nocturnal collections across 2 stations (Mar 20–26 nights). &nbsp;·&nbsp;
+    Herpetofauna: 3 collections across 2 stations (Mar 27 &amp; Mar 30). &nbsp;·&nbsp;
+    Bird surveys: 4 days embedded in terrestrial field days. Return voyage departs Mar 31.
+  </div>
+
+  <!-- quick links -->
+  <div class="ql-section">
+    <p class="ql-head">📎 Document Templates &amp; File Links</p>
+    <div class="ql-grid">
+      <a class="ql-link upload" href="https://envicommops.sharepoint.com/:f:/r/sites/ENVI-COMMCORPORATION/Shared%20Documents/ENVI-COMM%20ACTIVE%20PROJECTS/CID-2026-0362-MICHAEL%20A.%20MASALTA/PID-2026-0429-LORAINE%27S%20RIDGE%20GOLF%20COURSE%20PROJECT/ECC-EIS/GENERATED%20DOCUMENTS/ASSESSMENTS?csf=1&web=1&e=1fQ0up" target="_blank" rel="noopener">
+        <div class="ql-icon ql-icon-upl">📤</div>
+        <div class="ql-text">
+          <span class="ql-name">Upload Assessment Reports</span>
+          <span class="ql-desc">ACTIVE PROJECTS / Loraine's Ridge / ECC-EIS / GENERATED DOCUMENTS / ASSESSMENTS</span>
+        </div>
+        <span class="ql-arrow" style="color:var(--g1)">↗</span>
+      </a>
+      <hr class="ql-sep">
+      <a class="ql-link" href="https://envicommops.sharepoint.com/:w:/r/sites/EIAANDCHEMICALSTEAM/Shared%20Documents/TEMPLATES/REPORTS%20TEMPLATES/FIELD%20REPORT.docx?d=w78b6860a6f5840e6b4d8575b8967532d&csf=1&web=1&e=6cFWo4" target="_blank" rel="noopener">
+        <div class="ql-icon ql-icon-pre">📄</div>
+        <div class="ql-text">
+          <span class="ql-name">Pre-Assessment Field Report</span>
+          <span class="ql-desc">TEMPLATES / REPORTS TEMPLATES / FIELD REPORT.docx</span>
+        </div>
+        <span class="ql-arrow">↗</span>
+      </a>
+      <a class="ql-link" href="https://envicommops.sharepoint.com/:w:/r/sites/EIAANDCHEMICALSTEAM/Shared%20Documents/TEMPLATES/FORMS/SEA_Coordination_Day_Report_Branded.docx?d=wd2af4dfce0164adfa1d333e5159e0a82&csf=1&web=1&e=BtM3ac" target="_blank" rel="noopener">
+        <div class="ql-icon ql-icon-ass">📋</div>
+        <div class="ql-text">
+          <span class="ql-name">Assessment Field Report</span>
+          <span class="ql-desc">TEMPLATES / FORMS / SEA_Coordination_Day_Report_Branded.docx</span>
+        </div>
+        <span class="ql-arrow">↗</span>
+      </a>
+      <a class="ql-link" href="https://envicommops.sharepoint.com/:w:/r/sites/EIAANDCHEMICALSTEAM/Shared%20Documents/TEMPLATES/FORMS/SEA_Daily_Field_Report_Branded.docx?d=w56821981f918498c80d6a29e7db1c3eb&csf=1&web=1&e=geRHiP" target="_blank" rel="noopener">
+        <div class="ql-icon ql-icon-coo">📝</div>
+        <div class="ql-text">
+          <span class="ql-name">Coordination Report</span>
+          <span class="ql-desc">TEMPLATES / FORMS / SEA_Daily_Field_Report_Branded.docx</span>
+        </div>
+        <span class="ql-arrow">↗</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- roster -->
+  <div class="roster">
+    <p class="roster-head">SEA Team — Sub-team Assignments</p>
+    <div class="roster-grid">
+      <div class="sub t-marine"><h4>🐠 Marine Sub-team</h4><ul><li>Diana Bugay</li><li>Krizle Baliling</li><li>Ivanah Caralos</li><li>Ritchel Pecatoste</li></ul></div>
+      <div class="sub t-a"><h4>🌿 Terrestrial Team</h4><ul><li>Liezyl Sarato</li><li>Jansen Truya</li><li>Angel Tablan (Ma. Angelica)</li><li>Hannah Cañete</li></ul></div>
+      <div class="sub t-water"><h4>⚙️ Engineering Team</h4><ul><li>Justine Orcales</li><li>Mike Parangan</li></ul><div class="note-arrival">⚠ Departs Cebu Mar 25 (5 PM) · Arrives site Mar 26 AM.</div></div>
+    </div>
+  </div>
+
+  <!-- legend -->
+  <div class="legend">
+    <div class="leg"><div class="ldot" style="background:#AACCEE"></div>Travel</div>
+    <div class="leg"><div class="ldot" style="background:#BBD979"></div>Coordination</div>
+    <div class="leg"><div class="ldot" style="background:#82D4B0"></div>Marine / Corals</div>
+    <div class="leg"><div class="ldot" style="background:#AACE88"></div>Terrestrial A</div>
+    <div class="leg"><div class="ldot" style="background:#BBDD80"></div>Terrestrial B / Herp</div>
+    <div class="leg"><div class="ldot" style="background:#FAC87A"></div>Freshwater</div>
+    <div class="leg"><div class="ldot" style="background:#C8C7C0"></div>Water Quality</div>
+    <div class="leg"><div class="ldot" style="background:#E8AACC"></div>Geology / Geo</div>
+    <div class="leg"><div class="ldot" style="background:#C0BBEE"></div>Site / Survey</div>
+    <div class="leg"><div class="ldot" style="background:#DDD4F0"></div>Nocturnal / Bats</div>
+    <div class="leg"><div class="ldot" style="background:#D4EAA0;border:1.5px dashed #8CBF3F"></div>Rest</div>
+  </div>
+
+  <div id="timeline"></div>
+</div>
+
+</div><!-- end tab-itinerary -->
+
+<!-- ══ BUDGET TAB ══ -->
+<div id="tab-budget" class="tab-pane">
+<div class="budget-wrap">
+
+  <!-- summary cards -->
+  <div class="bsummary">
+    <div class="bcard hi"><div class="bcard-lbl">Total Budget</div><div class="bcard-val" id="b-total">₱166,250</div><div class="bcard-sub">Grand total projected</div></div>
+    <div class="bcard" id="bc-spent"><div class="bcard-lbl">Total Actual</div><div class="bcard-val" id="b-spent">₱0</div><div class="bcard-sub">Amount entered so far</div></div>
+    <div class="bcard" id="bc-remain"><div class="bcard-lbl">Remaining</div><div class="bcard-val" id="b-remain">₱166,250</div><div class="bcard-sub">Budget − Actual</div></div>
+    <div class="bcard"><div class="bcard-lbl">Line Items</div><div class="bcard-val" id="b-tracked">0 / 9</div><div class="bcard-sub">Categories logged</div></div>
+  </div>
+
+  <!-- utilization bar -->
+  <div class="util-wrap">
+    <div class="util-head">
+      <span class="util-label">Budget utilization</span>
+      <span class="util-pct" id="util-pct">0%</span>
+    </div>
+    <div class="util-track"><div class="util-fill" id="util-fill" style="width:0%"></div></div>
+  </div>
+
+  <div class="bnote">
+    <strong>📋 Instructions</strong>
+    Enter actual amounts in the <b>Actual (₱)</b> column as expenses are incurred. All values are saved automatically in your browser. Amounts exceeding the projected budget are highlighted in red.
+    &nbsp;<button class="breset" onclick="resetBudget()">↺ Reset all actuals</button>
+  </div>
+
+  <!-- ── MAIN EXPENSES ── -->
+  <div class="bsec-head">Project Expenses</div>
+  <table class="btable" id="main-table">
+    <thead>
+      <tr>
+        <th style="width:35%">Item</th>
+        <th class="num" style="width:14%">Projected (₱)</th>
+        <th class="num" style="width:14%">Actual (₱)</th>
+        <th class="num" style="width:10%">Variance</th>
+        <th style="width:10%">Status</th>
+        <th style="width:17%">Remarks</th>
+      </tr>
+    </thead>
+    <tbody id="main-tbody"></tbody>
+    <tfoot>
+      <tr>
+        <td><b>Grand Total</b></td>
+        <td class="num"><b>₱ 166,250.00</b></td>
+        <td class="num"><b id="main-actual-total">₱ 0.00</b></td>
+        <td class="num"><b id="main-variance-total">₱ 166,250.00</b></td>
+        <td></td><td></td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <!-- ── PER DIEM BREAKDOWN ── -->
+  <div class="bsec-head">Per Diem Breakdown</div>
+  <div class="bnote" style="margin-bottom:10px">
+    ₱1,000/person/day · March 22 and 29 (rest days — Sundays) are excluded from per diem.
+    Terrestrial & Marine team: 13 days each · Engineering team: 6 days each.
+  </div>
+  <div class="pdiem-grid" id="pdiem-grid"></div>
+  <table class="btable" style="margin-top:8px">
+    <tfoot>
+      <tr>
+        <td><b>Per Diem Total</b></td>
+        <td class="num"><b>₱ 100,000.00</b></td>
+        <td class="num"></td><td></td>
+      </tr>
+    </tfoot>
+  </table>
+
+</div>
+</div>
+
+<div class="footer">Envi-comm Corporation · Environmental Services Department · SEA Team &nbsp;|&nbsp; PID-2026-0429 · Loraine's Ridge Golf Course Project</div>
+
+<script>
+/* ══════════════════════════════════════════════════════════════════
+   DATA
+══════════════════════════════════════════════════════════════════ */
+const TERR="Terrestrial Team: Liezyl Sarato · Jansen Truya · Angel Tablan · Hannah Cañete";
+const MARINE="Marine Sub-team: Diana Bugay · Krizle Baliling · Ivanah Caralos · Ritchel Pecatoste";
+const ENG="Engineering Team: Justine Orcales · Mike Parangan";
+const ALL="All SEA Team members";
+const ALLF="Terrestrial Team + Marine Sub-team";
+
+const DAYS=[
+  // ── DAY 1 ──────────────────────────────────────────────────────
+  {n:1,phase:"Phase 1 — Travel (Cebu → Dipolog)",bub:"b-travel",day:"Wednesday",date:"Mar 18",
+   acts:[{id:"1_0",cls:"ca",title:"Depart Cebu — overnight voyage to Dipolog",sub:"5:00 PM Aboitiz · 8:30 PM ship departure from Pier 3 · estimated 12 hrs",who:ALL,parallel:false,alert:null,
+     secs:[
+       {h:"Afternoon — Departure",items:["5:00–6:00 PM: Aboitiz office to Cebu Pier 3","6:00–8:30 PM: Boarding at Cebu Pier 3","8:30 PM: MV departs Cebu Pier 3 → Galas, Dipolog Port"]},
+       {h:"Overnight",items:["12-hour voyage","Estimated arrival at Dipolog Port: 8:30 AM, March 19"]}
+     ],night:null}]},
+
+  // ── DAY 2 ──────────────────────────────────────────────────────
+  {n:2,bub:"b-travel",day:"Thursday",date:"Mar 19",
+   acts:[{id:"2_0",cls:"cb",title:"Arrive Dipolog · Client meeting · Barangay courtesy calls · Letter dissemination",sub:"8:30 AM arrive · full-day coordination · all teams",who:ALL,parallel:false,
+     alert:"Thursday — government offices open. All coordination and letter dissemination completed today.",
+     secs:[
+       {h:"Morning",items:["8:30–9:30 AM: Breakfast (Dipolog Port area)","9:30 AM–12:00 PM: Travel Dipolog Port → client's office; Conduct coordination meeting on assessment schedule and site access"]},
+       {h:"Afternoon — Agency & Barangay Visits",items:["12:00–1:00 PM: Lunch","1:00–1:15 PM: Travel to Department of Tourism office","1:15–1:45 PM: Coordination meeting — Local Tourism","1:45–2:15 PM: Travel to Brgy. Doña Josefa, Sindangan","2:15–2:45 PM: Disseminate & confirm request letter — Brgy. Doña Josefa","2:45–3:15 PM: Travel to Brgy. Madalag, Jose Dalman","3:15–3:45 PM: Disseminate & confirm request letter — Brgy. Madalag","3:45–4:00 PM: Travel to Municipality of Jose Dalman","4:00–4:30 PM: Disseminate request letter for CLUP","4:30–5:00 PM: Travel to accommodation (check-in)","5:00–6:00 PM: Dinner"]}
+     ],night:null}]},
+
+  // ── DAY 3 ──────────────────────────────────────────────────────
+  {n:3,phase:"Phase 2 — Baseline Field Assessments",bub:"b-field",day:"Friday",date:"Mar 20",
+   acts:[
+     {id:"3_0",cls:"cc",title:"Marine Station 1 — Corals, Fish, Seagrass, Seaweeds, Algae, Benthos",sub:"Full day · 6:30 AM–4:30 PM",who:MARINE,parallel:true,alert:"Friday — field work only, no government office visits.",
+      secs:[
+        {h:"4:00–6:00 AM: Breakfast & Preparation",items:["Prepare diving equipment, sampling kits, GPS, underwater cameras","Briefing on Station 1 dive plan (Figs. 4, 6, 7)"]},
+        {h:"6:00–6:30 AM: Travel to site",items:["Travel from accommodation to marine assessment station"]},
+        {h:"6:30 AM–12:00 NN: AM Assessment — Station 1",items:["Coral reef cover (belt transect method)","Fish species count and diversity (Roving Diver Technique)","Seagrass cover estimation and species ID","Seaweed and algae survey","Mollusk and benthic invertebrate counts"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: PM Assessment — Station 1 (continuation)",items:["Continue coral, fish, seagrass, seaweed, algae, and benthos surveys","Complete Station 1 data sheets","Preserve plankton tow samples"]}
+      ],night:null},
+     {id:"3_1",cls:"cd",title:"Terrestrial Station 1 — Flora & Fauna · 🐦 Bird Survey Day 1",sub:"Full day · 6:30 AM–4:30 PM · 🦇 Bat Station 1, Collection 1 (night)",who:TERR,parallel:true,alert:null,
+      secs:[
+        {h:"4:00–6:00 AM: Breakfast & Preparation",items:["Prepare field equipment: binoculars, mist nets, pitfall traps, plant press","Early start for bird point counts"]},
+        {h:"6:00–6:30 AM: Travel to project site",items:[]},
+        {h:"6:30 AM–12:00 NN: AM Assessment — Station 1",items:["Flora inventory: species list, cover class, density along transect","Avifauna: bird point counts and line transect (Day 1 of 4)","Mammal sign survey: tracks, burrows, scat"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: PM Assessment — Station 1 (continuation)",items:["Complete Station 1 flora and fauna data collection","Herpetofauna encounter survey (daytime)","Field data encoding and specimen notes"]},
+        {h:"6:00–10:00 PM: 🦇 Bat Station 1 — Collection 1",items:["Set up mist nets and bat detectors at Station 1 (Fig. 3)","Nocturnal bat survey: capture, ID, measurement, release","Personnel: Liezyl Sarato, Jansen Truya, Angel Tablan, Hannah Cañete","10:00–10:30 PM: Travel back to accommodation"]}
+      ],night:"🦇 Bat Station 1, Collection 1 — 6:00–10:00 PM"}
+   ]},
+
+  // ── DAY 4 ──────────────────────────────────────────────────────
+  {n:4,bub:"b-field",day:"Saturday",date:"Mar 21",
+   acts:[
+     {id:"4_0",cls:"cc",title:"Marine Station 1 (cont.) AM · Station 2 (Corals, Fish, Seagrass, Seaweeds, Algae, Benthos) PM",sub:"Stations 1 & 2 · 6:30 AM–4:30 PM",who:MARINE,parallel:true,alert:null,
+      secs:[
+        {h:"4:00–6:00 AM: Breakfast & Preparation",items:[]},
+        {h:"6:30 AM–12:00 NN: Cont. Station 1",items:["Complete any remaining Station 1 transects and data","Plankton tow — final Station 1 collection"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Station 2 — Begin",items:["Station 2: coral reef, fish, seagrass, seaweeds, algae, benthos survey","GPS waypoints, photo documentation","Data sheet completion"]}
+      ],night:null},
+     {id:"4_1",cls:"cd",title:"Terrestrial — Data Input AM · Station 2 Flora & Fauna PM",sub:"Morning data encoding · 1:00 PM field work · 🦇 Bat Station 1, Collection 2 (night)",who:TERR,parallel:true,alert:null,
+      secs:[
+        {h:"Morning — Rest & Data Input (9:00 AM onwards)",items:["Rest from nocturnal bat survey","9:00 AM: Encode Station 1 terrestrial data","Cross-check flora lists, fauna records, bird point count data"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Station 2 — Flora & Fauna",items:["Station 2 terrestrial transect (Fig. 1)","Flora inventory, avifauna (🐦 Bird Survey Day 2 of 4), fauna survey","Field data sheets and specimen notes"]},
+        {h:"6:00–10:00 PM: 🦇 Bat Station 1 — Collection 2",items:["Continue mist net and bat detector survey at Station 1","Capture, ID, measurement, release","10:00–10:30 PM: Travel back to accommodation"]}
+      ],night:"🦇 Bat Station 1, Collection 2 — 6:00–10:00 PM"}
+   ]},
+
+  // ── DAY 5 ──────────────────────────────────────────────────────
+  {n:5,bub:"b-rest",day:"Sunday",date:"Mar 22",isRest:true,
+   acts:[{id:"5_0",cls:"rest-card",title:"Rest Day — All SEA Team Members",sub:"Full rest · equipment check · battery recharge · data back-up",who:ALL,parallel:false,alert:null,
+     secs:[{h:"Rest & Optional Tasks",items:["Full rest day for all 8 SEA Team members in field","Equipment cleaning, battery recharge, sample kit restocking","Back up all field data to secondary storage","Informal debrief — notes on stations 1–2, observations, wildlife sightings","Prepare bat net setup plan for upcoming Station 1 Collection 3"]}],night:null}]},
+
+  // ── DAY 6 ──────────────────────────────────────────────────────
+  {n:6,bub:"b-field",day:"Monday",date:"Mar 23",
+   acts:[
+     {id:"6_0",cls:"cc",title:"Marine Station 2 (Corals, Fish, Seagrass, Seaweeds, Algae, Benthos) — Continuation",sub:"Full day · 6:30 AM–4:30 PM",who:MARINE,parallel:true,alert:null,
+      secs:[
+        {h:"4:00–6:00 AM: Breakfast & Preparation",items:[]},
+        {h:"6:30 AM–12:00 NN: Cont. Station 2 AM",items:["Continue Station 2 coral, fish, seagrass, seaweed, algae surveys","Benthic quadrat survey","Plankton tow — Station 2 collection"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Cont. Station 2 PM",items:["Complete all Station 2 data sheets","Prepare and preserve plankton specimens","Marine data encoding"]}
+      ],night:null},
+     {id:"6_1",cls:"cd",title:"Terrestrial Stations 3 & 4 — Flora & Fauna · 🐦 Bird Survey Day 3",sub:"Full day · 6:30 AM–4:30 PM · 🦇 Bat Station 1, Collection 3 (night)",who:TERR,parallel:true,alert:null,
+      secs:[
+        {h:"4:00–6:00 AM: Breakfast & Preparation",items:[]},
+        {h:"6:30 AM–12:00 NN: Station 3",items:["Flora inventory along Station 3 transect (Fig. 1)","Avifauna point count — Bird Survey Day 3 of 4","Fauna (mammal, reptile) survey"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Station 4",items:["Station 4 terrestrial transect survey","Flora, fauna, and avifauna data collection","Field data encoding"]},
+        {h:"6:00–10:00 PM: 🦇 Bat Station 1 — Collection 3",items:["Final collection at Station 1 mist net sites","Bat capture, ID, measurement, and release","10:00–10:30 PM: Travel back to accommodation"]}
+      ],night:"🦇 Bat Station 1, Collection 3 — 6:00–10:00 PM"}
+   ]},
+
+  // ── DAY 7 ──────────────────────────────────────────────────────
+  {n:7,bub:"b-field",day:"Tuesday",date:"Mar 24",
+   acts:[
+     {id:"7_0",cls:"cc",title:"Marine Station 3 — Corals, Fish, Seagrass, Seaweeds, Algae, Benthos",sub:"Full day · 6:30 AM–4:30 PM",who:MARINE,parallel:true,alert:null,
+      secs:[
+        {h:"4:00–6:00 AM: Breakfast & Preparation",items:[]},
+        {h:"6:30 AM–12:00 NN: Station 3 AM",items:["Station 3 coral reef transects — fish count, coral cover, substrate","Seagrass, seaweed, and algae survey","Plankton tow — Station 3 collection"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Station 3 PM",items:["Continue Station 3 benthic and fish surveys","Complete data sheets; prepare plankton specimens"]}
+      ],night:null},
+     {id:"7_1",cls:"cd",title:"Terrestrial — Data Input AM · Station 5 Flora & Fauna PM",sub:"Morning encoding · 1:00 PM field · 🦇 Bat Station 2, Collection 1 (night)",who:TERR,parallel:true,alert:null,
+      secs:[
+        {h:"Morning — Rest & Data Input",items:["Rest from nocturnal survey","9:00 AM: Encode Stations 3–4 data","Verify flora, fauna, and bird records for completeness"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Station 5 — Flora & Fauna",items:["Station 5 terrestrial transect (Fig. 1)","Flora inventory, avifauna, fauna survey — 🐦 Bird Survey Day 4 of 4"]},
+        {h:"6:00–10:00 PM: 🦇 Bat Station 2 — Collection 1",items:["Move to Bat Station 2 mist net sites (Fig. 3)","First collection at Station 2","10:00–10:30 PM: Travel back to accommodation"]}
+      ],night:"🦇 Bat Station 2, Collection 1 — 6:00–10:00 PM"}
+   ]},
+
+  // ── DAY 8 ──────────────────────────────────────────────────────
+  {n:8,bub:"b-field",day:"Wednesday",date:"Mar 25",
+   acts:[
+     {id:"8_0",cls:"cc",title:"Marine Station 3 (cont.) AM · Station 1 Mangrove PM",sub:"6:30 AM–4:30 PM",who:MARINE,parallel:true,alert:null,
+      secs:[
+        {h:"4:00–6:00 AM: Breakfast & Preparation",items:[]},
+        {h:"6:30 AM–12:00 NN: Cont. Station 3",items:["Complete remaining Station 3 coral and fish surveys","Plankton preservation and labeling","Data encoding for Station 3"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Mangrove Station 1",items:["Station 1 mangrove stand assessment (Fig. 5)","Species composition, stand density, basal area","Photo documentation and GPS waypoints"]}
+      ],night:null},
+     {id:"8_1",cls:"cd",title:"Terrestrial Stations 6 & 7 — Flora & Fauna",sub:"Full day · 6:30 AM–4:30 PM · 🦇 Bat Station 2, Collection 2 (night)",who:TERR,parallel:true,alert:null,
+      secs:[
+        {h:"4:00–6:00 AM: Breakfast & Preparation",items:[]},
+        {h:"6:30 AM–12:00 NN: Station 6",items:["Flora inventory, avifauna, and fauna survey — Station 6 (Fig. 1)","Complete data sheets for Station 6"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Station 7",items:["Flora inventory, avifauna, and fauna survey — Station 7 (Fig. 1)","Field data encoding; specimens labeled and preserved"]},
+        {h:"6:00–10:00 PM: 🦇 Bat Station 2 — Collection 2",items:["Continue mist net and bat detector survey at Station 2","Capture, ID, measurement, and release","10:00–10:30 PM: Travel back to accommodation"]}
+      ],night:"🦇 Bat Station 2, Collection 2 — 6:00–10:00 PM"},
+     {id:"8_2",cls:"ca",title:"Engineering Team — Departs Cebu for Dipolog (5:00 PM)",sub:"Overnight voyage · expected arrival Dipolog Mar 26 AM",who:ENG,parallel:false,alert:"Justine Orcales & Mike Parangan depart Cebu tonight. They will travel to the project site on March 26 morning.",
+      secs:[
+        {h:"5:00 PM: Depart Cebu",items:["Travel Cebu → Dipolog Port overnight voyage","Engineering team departs after completing Cebu-side preparations"]}
+      ],night:null}
+   ]},
+
+  // ── DAY 9 ──────────────────────────────────────────────────────
+  {n:9,bub:"b-field",day:"Thursday",date:"Mar 26",
+   acts:[
+     {id:"9_0",cls:"cc",title:"Marine Station 2 Mangrove AM · Station 3 Mangrove PM",sub:"Mangrove assessments — Stations 2 & 3 · 6:30 AM–4:30 PM",who:MARINE,parallel:true,alert:null,
+      secs:[
+        {h:"4:00–6:00 AM: Breakfast & Preparation",items:[]},
+        {h:"6:30 AM–12:00 NN: Mangrove Station 2",items:["Station 2 mangrove stand: species composition, density, basal area (Fig. 5)","Photo documentation, GPS waypoints"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Mangrove Station 3",items:["Station 3 mangrove stand assessment — completes all 3 mangrove stations","Data encoding and specimen notes"]}
+      ],night:null},
+     {id:"9_1",cls:"cd",title:"Terrestrial — Data Input AM · Upstream Creek Flora & Fauna PM",sub:"Encoding morning · creek survey 1:00 PM · 🦇 Bat Station 2, Collection 3 (night)",who:TERR,parallel:true,alert:null,
+      secs:[
+        {h:"Morning — Rest & Data Input",items:["Rest from nocturnal survey","9:00 AM: Encode Stations 6–7 data","Finalize flora, fauna, and bat data from prior days"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Upstream Creek — Flora & Fauna",items:["Upstream creek section: flora & fauna inventory","Fish species count, benthos — substrate and macro-invertebrates","Plankton tow — upstream station","Personnel: Liezyl Sarato, Jansen Truya, Angel Tablan, Hannah Cañete"]},
+        {h:"6:00–10:00 PM: 🦇 Bat Station 2 — Collection 3",items:["Final bat collection at Station 2 — completes all 6 collections","Capture, ID, measurement, and release","10:00–10:30 PM: Travel back to accommodation"]}
+      ],night:"🦇 Bat Station 2, Collection 3 — 6:00–10:00 PM (final bat collection)"},
+     {id:"9_2",cls:"cg",title:"Engineering Team — Arrive Dipolog · Travel to site · Preliminary site check",sub:"AM arrival · PM preliminary check + client meeting",who:ENG,parallel:false,alert:null,
+      secs:[
+        {h:"Morning — Arrival",items:["Arrive Dipolog Port from overnight voyage","Travel from Dipolog Port to accommodation/project site","Settle in; re-briefing from team leads"]},
+        {h:"1:00–4:30 PM: Preliminary Site Check",items:["Walk the project site; familiarize with layout","Meet with client if available","Preliminary observations: access points, major components, sensitive areas","GPS and photo documentation of initial site conditions"]}
+      ],night:null}
+   ]},
+
+  // ── DAY 10 ──────────────────────────────────────────────────────
+  {n:10,bub:"b-field",day:"Friday",date:"Mar 27",
+   acts:[
+     {id:"10_0",cls:"cc",title:"Marine — Plankton & Benthos Collection",sub:"Full day · specimen collection · field processing",who:MARINE,parallel:true,alert:"Friday — field work only. No government office visits.",
+      secs:[
+        {h:"4:00–6:00 AM: Breakfast & Preparation",items:[]},
+        {h:"6:30 AM–4:30 PM: Plankton & Benthos Collection",items:["Plankton net tows at all 3 marine stations","Benthic quadrat samples — substrate, benthic invertebrate collection","Field processing: fix and label all plankton and benthos specimens","Prepare specimens for laboratory identification"]}
+      ],night:null},
+     {id:"10_1",cls:"cd",title:"Terrestrial Station 8 AM + 🐍 Herp Stn 1 Col 1 · Midstream Creek PM + 🐍 Herp Stn 1 Col 2",sub:"Station 8 · herpetofauna day & night collection · midstream creek survey",who:TERR,parallel:true,alert:null,
+      secs:[
+        {h:"4:00–6:00 AM: Breakfast & Preparation",items:[]},
+        {h:"6:30 AM–12:00 NN: Station 8 + Herpetofauna Station 1 Col 1",items:["Station 8 terrestrial transect — flora, fauna, avifauna (Fig. 1) — completes all 8 stations","Herpetofauna Station 1, Collection 1: visual encounter survey, cover object search, leaf litter examination"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Midstream Creek — Flora & Fauna",items:["Midstream creek section: flora & fauna inventory","Fish species count, benthos, plankton tow","Personnel: Liezyl Sarato, Jansen Truya, Angel Tablan, Hannah Cañete"]},
+        {h:"6:00–10:00 PM: 🐍 Herp Station 1 — Collection 2",items:["Nocturnal herpetofauna survey at Station 1 (Fig. 3)","Spotlight survey for nocturnal reptiles and amphibians","10:00–10:30 PM: Travel back to accommodation"]}
+      ],night:"🐍 Herpetofauna Station 1, Collection 2 — 6:00–10:00 PM"},
+     {id:"10_2",cls:"ci",title:"Engineering — Site Assessment 1 (full day)",sub:"Geotagging · Pedology · Geology & Geomorphology",who:ENG,parallel:true,alert:null,
+      secs:[
+        {h:"6:30 AM–12:00 NN: Site Assessment 1 AM",items:["Geotag each project component per the Site Development Plan","Photograph and document all major development footprints","Pedology: sieve soil samples, test moisture, classify soil type at building/structure locations"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Site Assessment 1 PM",items:["Geology: note overall landscape — valleys, hills, plains, slopes","Identify signs of instability: hummocky ground, tilted trees, old landslide scars","Find exposed rock, road cuts, riverbeds; identify fault lines, fractures, shear zones","Geomorphology: map natural drainage, check for flooding signs, identify wetland areas","Waterbody inventory: note natural waterways and drainage within project area"]}
+      ],night:null}
+   ]},
+
+  // ── DAY 11 ──────────────────────────────────────────────────────
+  {n:11,bub:"b-field",day:"Saturday",date:"Mar 28",
+   acts:[
+     {id:"11_0",cls:"cc",title:"Marine — Plankton & Benthos Laboratory",sub:"Species identification · specimen processing · data encoding",who:MARINE,parallel:true,alert:null,
+      secs:[
+        {h:"Full Day — Plankton & Benthos Lab",items:["Microscopic identification of plankton specimens","Benthic invertebrate species identification","Data encoding: species lists, abundance, diversity indices","Label and preserve all identified specimens for transport"]}
+      ],night:null},
+     {id:"11_1",cls:"cd",title:"Terrestrial — Rest AM · Data Input",sub:"Morning rest · data encoding and cross-check",who:TERR,parallel:false,alert:null,
+      secs:[
+        {h:"Morning — Rest",items:["Rest from nocturnal herpetofauna survey"]},
+        {h:"9:00 AM onwards — Data Input",items:["Encode all remaining terrestrial assessment data (Stations 6–8, creek upstream/midstream)","Cross-check species lists, transect records, and bat/herp data","Organize and label all biological specimens for transport"]}
+      ],night:null},
+     {id:"11_2",cls:"ci",title:"Engineering — Site Assessment 2 (full day)",sub:"Continued site characterization · supplemental data",who:ENG,parallel:true,alert:null,
+      secs:[
+        {h:"6:30 AM–12:00 NN: Site Assessment 2 AM",items:["Continue detailed site characterization","Revisit flagged areas from Day 10 for additional measurements","Supplemental geotagging and photography"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Site Assessment 2 PM",items:["Additional pedology sampling at remaining component locations","Finalize geology and geomorphology field observations","Drainage mapping and waterbody cross-check"]}
+      ],night:null}
+   ]},
+
+  // ── DAY 12 ──────────────────────────────────────────────────────
+  {n:12,bub:"b-rest",day:"Sunday",date:"Mar 29",
+   acts:[
+     {id:"12_0",cls:"rest-card",title:"Rest Day — Terrestrial Team & Marine Sub-team",sub:"Full rest · data back-up · prep for final field day",who:"Terrestrial Team + Marine Sub-team",parallel:false,alert:null,
+      secs:[{h:"Rest & Optional Tasks",items:["Full rest for Terrestrial and Marine teams","Equipment check and re-stocking for downstream creek survey","Back up all field data; prepare field data sheets for March 30","Optional: informal team debrief"]}],night:null},
+     {id:"12_1",cls:"ci",title:"Engineering — Site Assessment 3 (full day)",sub:"Final site assessment · data consolidation",who:ENG,parallel:false,alert:null,
+      secs:[
+        {h:"6:30 AM–12:00 NN: Site Assessment 3 AM",items:["Final comprehensive site walk and documentation","Verify all geotagged components against Site Development Plan","Confirm drainage, waterbody, and geological observations"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Site Assessment 3 PM (continuation)",items:["Complete all remaining site assessment data","Finalize pedology, geology, and geomorphology field records","Photography and GPS data export"]}
+      ],night:null}
+   ]},
+
+  // ── DAY 13 ──────────────────────────────────────────────────────
+  {n:13,phase:"Phase 3 — Final Surveys & Agency Visit",bub:"b-agency",day:"Monday",date:"Mar 30",
+   acts:[
+     {id:"13_0",cls:"cf",title:"Terrestrial — Downstream Creek Flora & Fauna · 🐍 Herp Station 2, Collection 3",sub:"6:30 AM–4:30 PM · herpetofauna final collection (night)",who:TERR,parallel:true,alert:null,
+      secs:[
+        {h:"4:00–6:00 AM: Breakfast & Preparation",items:[]},
+        {h:"6:30 AM–12:00 NN: Downstream Creek — Flora & Fauna",items:["Downstream creek section: flora & fauna inventory — completes upstream–midstream–downstream sequence","Fish species count, benthos, plankton tow — downstream","GPS waypoints and photo documentation"]},
+        {h:"12:00–1:00 PM: Lunch",items:[]},
+        {h:"1:00–4:30 PM: Data Input",items:["Encode downstream creek data","Finalize and cross-check all creek assessment records"]},
+        {h:"6:00–10:00 PM: 🐍 Herp Station 2 — Collection 3",items:["Final herpetofauna collection — Station 2 (Fig. 3)","Completes all herpetofauna collections (3 total)","10:00–10:30 PM: Travel back to accommodation"]}
+      ],night:"🐍 Herpetofauna Station 2, Collection 3 — 6:00–10:00 PM (final collection)"},
+     {id:"13_1",cls:"cc",title:"Marine — Plankton & Benthos Laboratory",sub:"Continued specimen identification & data encoding",who:MARINE,parallel:true,alert:null,
+      secs:[
+        {h:"Full Day — Plankton & Benthos Lab",items:["Continue and finalize plankton and benthos species identification","Complete marine data encoding — all stations (1–3) and mangroves (1–3)","Prepare all specimens for packaging and transport to Cebu"]}
+      ],night:null},
+     {id:"13_2",cls:"cb",title:"Engineering — Meet with R9 Case Handler (EMB Region IX)",sub:"Monday — government offices open · AI coordination",who:ENG,parallel:false,
+      alert:"Monday — all government offices open. EMB Region IX coordination scheduled today.",
+      secs:[
+        {h:"Meeting with EMB Region IX Case Handler",items:["Present initial field assessment findings","Discuss Assessment Instrument (AI) requirements","Gather supplemental data needed for EIARC submission","Coordinate any additional agency data requests"]}
+      ],night:null}
+   ]},
+
+  // ── DAY 14 ──────────────────────────────────────────────────────
+  {n:14,phase:"Phase 4 — Data Consolidation & Return",bub:"b-wrap",day:"Tuesday",date:"Mar 31",
+   acts:[{id:"14_0",cls:"cg",title:"All teams — Data Input · Specimen packaging · Preparation for return to Cebu",sub:"Full-day consolidation · 1:00 PM departure prep · return voyage tonight",who:ALL,parallel:false,alert:null,
+     secs:[
+       {h:"Morning — Data Input (all teams)",items:["Finalize all field data encoding for all assessment components","Cross-check species lists, specimen inventories, and GPS records","Marine team: complete plankton and benthos data encoding","Terrestrial team: finalize creek, herpetofauna, and bat data","Engineering team: complete site assessment data input"]},
+       {h:"12:00–1:00 PM: Lunch",items:[]},
+       {h:"1:00–5:00 PM: Preparation for Return",items:["Pack and inventory all field equipment","Secure all biological specimens for transport (label, fix, box)","Settle accommodation and prepare for travel to port","Travel from accommodation to Dipolog Port"]},
+       {h:"Evening — Return Voyage",items:["Board vessel at Dipolog Port","Overnight voyage: Dipolog → Cebu Pier 3 (approx. 12 hrs)","Estimated arrival Cebu: 8:30 AM, April 1","Transfer from Pier 3 to Aboitiz office"]}
+     ],night:null}]}
+];
+
+/* ══════════════════════════════════════════════════════════════════
+   STATE
+══════════════════════════════════════════════════════════════════ */
+const STORE_KEY='sea_itinerary_done_v6';
+const REMARKS_KEY='sea_itinerary_remarks_v6';
+let openId=null;
+
+function loadDone(){
+  try{return new Set(JSON.parse(localStorage.getItem(STORE_KEY)||'[]'))}catch(e){return new Set()}
+}
+function saveDone(s){localStorage.setItem(STORE_KEY,JSON.stringify([...s]))}
+let done=loadDone();
+
+function loadRemarks(){try{return JSON.parse(localStorage.getItem(REMARKS_KEY)||'{}')}catch(e){return{}}}
+function saveRemarks(r){localStorage.setItem(REMARKS_KEY,JSON.stringify(r))}
+let remarks=loadRemarks();
+
+/* ══════════════════════════════════════════════════════════════════
+   REMARKS
+══════════════════════════════════════════════════════════════════ */
+function saveRemark(id,val){
+  if(val.trim()) remarks[id]=val; else delete remarks[id];
+  saveRemarks(remarks);
+  const rs=document.getElementById('rs_'+id);
+  if(rs){rs.classList.add('show');setTimeout(()=>rs.classList.remove('show'),1500);}
+  updateRemarkPreview(id,val);
+}
+function updateRemarkPreview(id,val){
+  const el=document.getElementById('rp_'+id);
+  if(!el) return;
+  const t=val?val.trim():'';
+  if(t){el.textContent='📝 '+( t.length>70?t.slice(0,70)+'…':t );el.classList.add('vis');}
+  else{el.textContent='';el.classList.remove('vis');}
+}
+function refreshAllPreviews(){Object.entries(remarks).forEach(([id,v])=>updateRemarkPreview(id,v));}
+
+/* ══════════════════════════════════════════════════════════════════
+   RENDER
+══════════════════════════════════════════════════════════════════ */
+function render(){
+  const tl=document.getElementById('timeline');
+  tl.innerHTML='';
+  DAYS.forEach(d=>{
+    if(d.phase){
+      const ph=document.createElement('div');
+      ph.className='phase-label'+(d.n===1?' first':'');
+      ph.textContent=d.phase;
+      tl.appendChild(ph);
+    }
+    const row=document.createElement('div'); row.className='tl-row';
+
+    // day label
+    const dl=document.createElement('div'); dl.className='tl-day';
+    const dayTotal=d.acts.length;
+    const dayDone=d.acts.filter(a=>done.has(a.id)).length;
+    const dayPct=dayTotal>0?Math.round((dayDone/dayTotal)*100):0;
+    dl.innerHTML=`
+      <span class="day-bubble ${d.bub}">${d.n}</span><span class="day-n">${d.day}</span>
+      <span class="day-d">${d.date}</span>
+      <span class="day-prog">
+        <div class="day-prog-bar"><div class="day-prog-fill" style="width:${dayPct}%"></div></div>
+        <span class="day-prog-txt">${dayDone}/${dayTotal} · ${dayPct}%</span>
+      </span>`;
+    row.appendChild(dl);
+
+    const acts=document.createElement('div'); acts.className='tl-acts';
+    d.acts.forEach(a=>{
+      const pid='panel_'+a.id;
+      const isDone=done.has(a.id);
+
+      // button
+      const btn=document.createElement('button');
+      btn.className='act '+a.cls+(isDone?' done':'')+(d.isRest?' no-click':'');
+      btn.dataset.id=a.id;
+
+      // checkbox
+      const chk=document.createElement('span');
+      chk.className='act-check'+(d.isRest?' locked-overlay':'');
+      chk.innerHTML=`<svg viewBox="0 0 10 10" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>`;
+      if(!d.isRest){
+        chk.onclick=e=>{e.stopPropagation();handleCheck(a.id);};
+      }
+      btn.appendChild(chk);
+
+      // content
+      const content=document.createElement('div');
+      content.innerHTML=`
+        <div class="act-hd"><span class="act-title">${a.title}</span>${a.parallel?'<span class="p-badge">Parallel</span>':''}</div>
+        <div class="act-sub">${a.sub}</div>
+        <div class="act-who">${a.who}</div>
+        ${a.night?`<div class="act-night">🌙 ${a.night.replace(/\n/g,' · ')}</div>`:''}
+        <div class="done-stamp">✓ Completed</div>
+        <div class="act-remark-preview" id="rp_${a.id}"></div>`;
+      btn.appendChild(content);
+
+      if(!d.isRest) btn.onclick=()=>togglePanel(pid);
+      acts.appendChild(btn);
+
+      // panel
+      const panel=document.createElement('div'); panel.className='panel'; panel.id=pid;
+      const alertHTML=a.alert?`<div class="panel-alert">ℹ️ ${a.alert}</div>`:'';
+      const secsHTML=a.secs.map(s=>`<div class="panel-sec"><h5>${s.h}</h5><ul>${s.items.map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('');
+      const nightHTML=a.night?`<div class="panel-night"><strong>🌙 Night Survey (same day, after dark)</strong>${a.night.replace(/\n/g,'<br>')}</div>`:'';
+      const savedRemark=(remarks[a.id]||'').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+      panel.innerHTML=`<div class="panel-inner">${alertHTML}<h4>${a.title}</h4><p class="who"><span>Team:</span> ${a.who}</p>${secsHTML}${nightHTML}<div class="remarks-section"><div class="remarks-label">📝 Remarks / Field Notes</div><textarea class="remarks-textarea" id="rm_${a.id}" placeholder="Add field notes, observations, issues, or updates here…" oninput="saveRemark('${a.id}',this.value)"></textarea><div class="remarks-saved" id="rs_${a.id}">Saved ✓</div></div></div><div class="panel-close-row"><button class="close-btn" onclick="closePanel('${pid}')">✕ close</button></div>`;
+      // set textarea value after injection to avoid HTML-escaping issues
+      const ta=panel.querySelector('.remarks-textarea');
+      if(ta) ta.value=remarks[a.id]||'';
+      acts.appendChild(panel);
+    });
+
+    row.appendChild(acts);
+    tl.appendChild(row);
+
+    if([2,7,8,11,12].includes(d.n)){
+      const hr=document.createElement('hr'); hr.className='phase-div'; tl.appendChild(hr);
+    }
+  });
+
+  updateProgress();
+  refreshAllPreviews();
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   PROGRESS
+══════════════════════════════════════════════════════════════════ */
+function allActivityIds(){
+  return DAYS.flatMap(d=>d.acts.filter(a=>!d.isRest).map(a=>a.id));
+}
+function updateProgress(){
+  const all=allActivityIds();
+  const total=all.length;
+  const completed=all.filter(id=>done.has(id)).length;
+  const pct=total>0?Math.round((completed/total)*100):0;
+  document.getElementById('prog-fill').style.width=pct+'%';
+  document.getElementById('prog-count').textContent=`${completed} / ${total} activities`;
+  document.getElementById('prog-pct').textContent=`${pct}% complete`;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   PANEL TOGGLE
+══════════════════════════════════════════════════════════════════ */
+function togglePanel(pid){
+  const el=document.getElementById(pid);
+  if(!el) return;
+  if(el.classList.contains('open')){el.classList.remove('open');openId=null;return;}
+  if(openId) document.getElementById(openId)?.classList.remove('open');
+  el.classList.add('open'); openId=pid;
+  setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'nearest'}),60);
+}
+function closePanel(pid){document.getElementById(pid)?.classList.remove('open');openId=null;}
+
+/* ══════════════════════════════════════════════════════════════════
+   TICK-OFF
+══════════════════════════════════════════════════════════════════ */
+function handleCheck(id){ toggleDone(id); }
+function toggleDone(id){
+  if(done.has(id)) done.delete(id);
+  else done.add(id);
+  saveDone(done);
+  render();
+  if(openId){
+    setTimeout(()=>{const el=document.getElementById(openId);if(el&&el.classList.contains('open')){}},10);
+  }
+}
+
+function confirmReset(){
+  if(confirm('Reset all progress? This cannot be undone.')){
+    done=new Set(); saveDone(done); render();
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   INIT
+══════════════════════════════════════════════════════════════════ */
+render();
+
+/* ══════════════════════════════════════════════════════════════════
+   TAB SWITCHER
+══════════════════════════════════════════════════════════════════ */
+function switchTab(id, btn){
+  document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('tab-'+id).classList.add('active');
+  btn.classList.add('active');
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   BUDGET DATA
+══════════════════════════════════════════════════════════════════ */
+const BUDGET_KEY='sea_budget_v1';
+const BUDGET_ITEMS=[
+  {id:'diem',      label:'Total Per Diem (10 personnel)',           projected:100000, remarks:'₱1,000/person/day. 8 staff × 13 days + 2 staff × 6 days. Rest days (Mar 22 & 29) excluded.'},
+  {id:'scuba',     label:'Scuba Diving Package (2 dive masters, gears, camera, meals)', projected:34000, remarks:'Estimated only. Gears ₱2,400/day, Dive Masters ₱2,500/day, Camera ₱1,000/day, O₂ refill ₱1,600. Alt: rent 24 tanks = ₱9,600.'},
+  {id:'boat',      label:'2 Rented Boats for 3 days',               projected:21000, remarks:'Estimated only.'},
+  {id:'local-mar', label:'3 Locals — Marine (3 days, Mar 20–22)',   projected:1500,  remarks:'Lunch included.'},
+  {id:'local-mng', label:'2 Locals — Mangrove (3 days, Mar 23–25)', projected:1500,  remarks:'Lunch included.'},
+  {id:'local-frw', label:'1 Local — Freshwater (3 days, Mar 24–26)',projected:1500,  remarks:'Lunch included.'},
+  {id:'local-ter', label:'1 Local — Terrestrial (9 days, Mar 20–26)',projected:6750, remarks:'Lunch and dinner included (assists nocturnal assessment).'},
+  {id:'misc',      label:'Miscellaneous / Contingency',              projected:0,     remarks:'Enter any unbudgeted expenses here.'},
+];
+
+const PDIEM=[
+  {name:'Diana',     days:13},{name:'Krizle',      days:13},
+  {name:'Ivanah',    days:13},{name:'Liezyl',      days:13},
+  {name:'Jansen',    days:13},{name:'Hannah',      days:13},
+  {name:'Ritchel',   days:13},{name:'Ma. Angelica',days:13},
+  {name:'Justine',   days:6}, {name:'Mike',        days:6},
+];
+
+const GRAND_TOTAL=166250;
+
+function loadBudget(){try{return JSON.parse(localStorage.getItem(BUDGET_KEY)||'{}')}catch(e){return{}}}
+function saveBudgetData(d){localStorage.setItem(BUDGET_KEY,JSON.stringify(d))}
+let budgetData=loadBudget();
+
+function fmt(n){return '₱ '+n.toLocaleString('en-PH',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function statusBadge(proj,actual){
+  if(actual===null||actual===undefined||actual==='') return '<span class="bstatus bs-pending">Pending</span>';
+  const a=parseFloat(actual)||0;
+  if(a===0) return '<span class="bstatus bs-pending">Pending</span>';
+  if(a>proj) return '<span class="bstatus bs-over">Over budget</span>';
+  if(a<proj) return '<span class="bstatus bs-partial">Partial</span>';
+  return '<span class="bstatus bs-done">Done</span>';
+}
+
+function renderBudget(){
+  // Main table
+  const tbody=document.getElementById('main-tbody');
+  tbody.innerHTML='';
+  let totalActual=0;
+  let tracked=0;
+  BUDGET_ITEMS.forEach(item=>{
+    const stored=budgetData[item.id];
+    const actual=stored!==undefined&&stored!==''?parseFloat(stored)||0:null;
+    if(actual!==null&&actual>0) tracked++;
+    const actNum=actual||0;
+    totalActual+=actNum;
+    const variance=item.projected-actNum;
+    const over=actual!==null&&actNum>item.projected;
+    const tr=document.createElement('tr');
+    tr.innerHTML=`
+      <td>${item.label}</td>
+      <td class="num">${item.projected>0?fmt(item.projected):'—'}</td>
+      <td class="num"><input class="actual-input${over?' over':''}" type="number" min="0" step="0.01"
+        placeholder="0.00" value="${stored||''}" data-id="${item.id}"
+        oninput="updateBudgetItem('${item.id}',this)"></td>
+      <td class="num" id="var-${item.id}" style="color:${over?'#c0392b':variance===item.projected?'var(--muted)':'var(--g1)'}">${item.projected>0?fmt(variance):'—'}</td>
+      <td>${statusBadge(item.projected,stored)}</td>
+      <td class="remarks">${item.remarks}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // Totals
+  const allProj=BUDGET_ITEMS.reduce((s,i)=>s+i.projected,0);
+  document.getElementById('main-actual-total').textContent=fmt(totalActual);
+  const totVar=allProj-totalActual;
+  const varEl=document.getElementById('main-variance-total');
+  varEl.textContent=fmt(totVar);
+  varEl.style.color=totVar<0?'#c0392b':'var(--g1)';
+
+  // Summary cards
+  document.getElementById('b-spent').textContent=fmt(totalActual);
+  const remain=GRAND_TOTAL-totalActual;
+  document.getElementById('b-remain').textContent=fmt(remain);
+  document.getElementById('b-tracked').textContent=tracked+' / '+BUDGET_ITEMS.length;
+  const remCard=document.getElementById('bc-remain');
+  remCard.className='bcard'+(remain<0?' danger':remain<GRAND_TOTAL*0.2?' warn':'');
+  const spCard=document.getElementById('bc-spent');
+  spCard.className='bcard'+(totalActual>GRAND_TOTAL?' danger':'');
+
+  // Utilization bar
+  const pct=Math.min((totalActual/GRAND_TOTAL)*100,100);
+  const over2=totalActual>GRAND_TOTAL;
+  document.getElementById('util-fill').style.width=pct+'%';
+  document.getElementById('util-fill').className='util-fill'+(over2?' over':'');
+  document.getElementById('util-pct').textContent=Math.round((totalActual/GRAND_TOTAL)*100)+'%';
+
+  // Per diem grid
+  const grid=document.getElementById('pdiem-grid');
+  grid.innerHTML='';
+  PDIEM.forEach(p=>{
+    const amt=p.days*1000;
+    grid.innerHTML+=`<div class="pdiem-card">
+      <div><div class="pdiem-name">${p.name}</div><div class="pdiem-days">₱1,000 × ${p.days} days</div></div>
+      <div class="pdiem-amt">${fmt(amt)}</div></div>`;
+  });
+}
+
+function updateBudgetItem(id, input){
+  const val=input.value.trim();
+  budgetData[id]=val;
+  saveBudgetData(budgetData);
+  // Recompute inline for speed
+  const item=BUDGET_ITEMS.find(i=>i.id===id);
+  if(!item) return;
+  const num=parseFloat(val)||0;
+  const over=val!==''&&num>item.projected;
+  input.className='actual-input'+(over?' over':'');
+  renderBudget();
+}
+
+function resetBudget(){
+  if(confirm('Reset all actual amounts? This cannot be undone.')) {
+    budgetData={};
+    saveBudgetData(budgetData);
+    renderBudget();
+  }
+}
+
+renderBudget();
+
+</script>
+</body>
+</html>
